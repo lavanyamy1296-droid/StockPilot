@@ -1,0 +1,62 @@
+[
+  {
+    "id": "p1",
+    "sku": "EL-1001",
+    "name": "Wireless Mouse",
+    "category": "Electronics",
+    "supplier": "TechSource",
+    "price": 599,
+    "quantity": 34,
+    "reorderLevel": 10
+  },
+  {
+    "id": "p2",
+    "sku": "OF-2001",
+    "name": "A4 Notebook",
+    "category": "Stationery",
+    "supplier": "PaperTrail",
+    "price": 85,
+    "quantity": 8,
+    "reorderLevel": 15
+  },
+  {
+    "id": "p3",
+    "sku": "EL-1002",
+    "name": "USB-C Cable",
+    "category": "Electronics",
+    "supplier": "TechSource",
+    "price": 249,
+    "quantity": 19,
+    "reorderLevel": 8
+  },
+  {
+    "id": "p4",
+    "sku": "OF-2002",
+    "name": "Desk Organizer",
+    "category": "Office",
+    "supplier": "WorkNest",
+    "price": 349,
+    "quantity": 4,
+    "reorderLevel": 6
+  },
+  {
+    "id": "p5",
+    "sku": "KT-3001",
+    "name": "Steel Water Bottle",
+    "category": "Kitchen",
+    "supplier": "DailyGoods",
+    "price": 399,
+    "quantity": 52,
+    "reorderLevel": 12
+  },
+  {
+    "id": "p6",
+    "sku": "EL-1003",
+    "name": "Bluetooth Speaker",
+    "category": "Electronics",
+    "supplier": "TechSource",
+    "price": 1299,
+    "quantity": 0,
+    "reorderLevel": 5
+  }
+]

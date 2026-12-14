@@ -1,0 +1,20 @@
+[
+  {
+    "id": "m1",
+    "productId": "p1",
+    "productName": "Wireless Mouse",
+    "type": "IN",
+    "quantity": 20,
+    "note": "Supplier delivery",
+    "createdAt": "2026-12-12T10:00:00Z"
+  },
+  {
+    "id": "m2",
+    "productId": "p2",
+    "productName": "A4 Notebook",
+    "type": "OUT",
+    "quantity": 7,
+    "note": "Counter sales",
+    "createdAt": "2026-12-13T08:30:00Z"
+  }
+]
